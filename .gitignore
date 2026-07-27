@@ -1,0 +1,16 @@
+# 编译产物
+process_copy
+Mod/copy
+*.o
+
+# 测试文件
+test_src.txt
+test_copy.txt
+
+# 编辑器
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
